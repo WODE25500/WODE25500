@@ -1,50 +1,57 @@
 # WODE25500
 
-### AI Agent Tooling · LLM Runtime · Context Optimization
+### AI 工作流 · 模型评测 · 知识库与 AI 运营
 
-I build open-source tooling for LLM-powered coding agents: harness integrations, context and token reduction, persistent memory, evaluation workflows, and secure cross-platform runtimes.
+我使用 AI 工具完成项目搭建、流程设计、测试验证、文档整理和持续维护，关注如何把大模型用于可复现的日常工作和业务流程。
 
-My current focus is building integrations around **DeepSeek Harness (DSH)** and **Codex**, with upstream contributions to **[microsoft/SkillOpt](https://github.com/microsoft/SkillOpt)**.
+我的定位是 **AI 工具应用与评测实践者**，不是独立软件工程师。我的优势是愿意持续实践、整理问题、测试流程，并使用 AI 辅助完成迭代。
 
-**Open to AI engineering roles involving:** AI agents, applied AI, LLM developer tooling, runtime infrastructure, and evaluation systems.
+## 求职方向
 
-## Selected upstream contributions
+- 大模型评测 / AI 数据质量
+- AI 知识库 / 数据运营
+- AI 工作流 / 低代码运营
+- AI 应用 QA 助理
 
-### [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt) · 10 merged pull requests
+## 我可以做什么
 
-SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents.
+- 使用 AI 工具拆解任务、生成初版方案并持续迭代
+- 按照规则整理测试案例，记录输入、预期结果、实际结果和问题分类
+- 整理知识库、README、FAQ、Issue、安装说明和故障排查文档
+- 使用低代码与 AI 工作流工具搭建简单的知识库或自动化流程
+- 在 AI 辅助下跟进开源项目的测试、CI、版本发布和 issue 分类
 
-| Area | Contribution |
+## AI 辅助开源实践
+
+### [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt)
+
+通过 AI 辅助流程参与该项目，已有 10 个 PR 合并。工作涉及 DeepSeek Harness 集成、文档、测试验证、安全与兼容性改进。
+
+这些经历主要体现 AI 辅助任务拆解、测试迭代、文档整理与开源协作能力，不等同于独立软件开发经验。
+
+## 代表项目
+
+| 项目 | 实践内容 |
 | --- | --- |
-| Agent integration | Added a DeepSeek Harness integration to SkillOpt-Sleep plugins ([#237](https://github.com/microsoft/SkillOpt/pull/237)) |
-| Security | Hardened command handling, dependency loading, path boundaries, exports, and the local WebUI ([#249](https://github.com/microsoft/SkillOpt/pull/249), [#264](https://github.com/microsoft/SkillOpt/pull/264)) |
-| Concurrency | Added a thread-safe backend cache and safer export redaction ([#251](https://github.com/microsoft/SkillOpt/pull/251)) |
-| Cross-platform | Fixed Windows command resolution, shell quoting, and PowerShell invocation paths ([#246](https://github.com/microsoft/SkillOpt/pull/246), [#250](https://github.com/microsoft/SkillOpt/pull/250)) |
-| Evaluation | Added a systematic-debugging scenario pack for agent evaluation ([#254](https://github.com/microsoft/SkillOpt/pull/254)) |
+| [dsh-token-caveman](https://github.com/WODE25500/dsh-token-caveman) | 在 AI 辅助下完成安装修复、技能注册、测试、CI、文档和 `v0.1.1` 发布 |
+| [dsh-token-diet](https://github.com/WODE25500/dsh-token-diet) | 使用 AI 辅助维护上下文压缩工具，处理测试、文档与 CI |
+| [dsh-skillopt](https://github.com/WODE25500/dsh-skillopt) | 参与会话复盘、验证门槛和技能沉淀工具的搭建与维护 |
 
-## Featured projects
+## 我的工作方式
 
-| Project | What it does |
-| --- | --- |
-| [dsh-skillopt](https://github.com/WODE25500/dsh-skillopt) | Turns recurring DSH sessions into validated reusable skills using replay and held-out quality gates |
-| [dsh-token-diet](https://github.com/WODE25500/dsh-token-diet) | Zero-dependency toolkit for slimming large text, JSON, and CSV before it enters model context |
-| [dsh-token-caveman](https://github.com/WODE25500/dsh-token-caveman) | Reduces output token usage by enforcing terse prose while preserving essential information |
-| [dsh-codex](https://github.com/WODE25500/dsh-codex) | Codex CLI integration for one-shot tasks, repository reviews, session continuation, and read-only sandboxing |
+1. 明确目标和适用场景
+2. 让 AI 提供方案和初稿
+3. 实际运行，并记录检查结果与问题
+4. 持续修改，直到可以复现和说明
 
-## Engineering focus
+## 正在提升
 
-- Agent harness adapters and tool runtimes
-- Context efficiency, token budgeting, and persistent memory
-- Evaluation gates and self-improvement loops for LLM agents
-- Sandboxing, secret redaction, and cross-platform security
-- Concurrency and reproducible runtime optimization
+- 结构化表达：结论、依据、风险、下一步
+- 模型评测标准、错误分类与测试报告
+- Git、JSON、API 和日志等基础技术概念
 
-## Current work
+## 联系我
 
-I am currently working on evaluation concurrency, rollout caching, SearchQA micro-batching, and persistent Codex runtime transport for SkillOpt workflows.
+希望寻找 AI 评测、数据质量、知识库运营、AI 工作流或 AI 应用 QA 相关机会。
 
-## Let's connect
-
-I am open to AI engineering roles, open-source collaborations, and practical conversations about agent runtimes and LLM tooling.
-
-For opportunities, open an issue in this repository or reach out through my [GitHub profile](https://github.com/WODE25500).
+可以通过 GitHub Issue 联系我，或直接向我的 [GitHub 主页](https://github.com/WODE25500) 发起协作。
